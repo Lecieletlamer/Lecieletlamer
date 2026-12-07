@@ -15,7 +15,7 @@ export default function CollectionExample() {
         <Link className="wordmark" href="/">Lecieletlamer</Link>
         <div className="header-right"><nav className="main-nav" aria-label="Main navigation">
           <Link href="/creations">CREATIONS</Link><Link href="/journeys">JOURNEYS</Link><Link href="/collections">COLLECTIONS</Link><Link href="/photograph">PHOTOGRAPH</Link>
-        </nav></div>
+        </nav><details className="mobile-menu"><summary>MENU +</summary><div className="mobile-menu-panel"><Link href="/creations">01 / CREATIONS</Link><Link href="/journeys">02 / JOURNEYS</Link><Link href="/collections">03 / COLLECTIONS</Link><Link href="/photograph">04 / PHOTOGRAPH</Link></div></details></div>
       </header>
       <article className="article-wrap">
         <div className="article-heading">
