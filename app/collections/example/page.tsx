@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const images = [
@@ -23,7 +24,7 @@ export default function CollectionExample() {
           <h1>Notes from a quiet afternoon at the museum</h1>
           <p>一次关于观看的记录。展厅、作品与观众之间，存在着一些不容易被带走，却值得被记下来的瞬间。</p>
         </div>
-        <img className="article-hero" src={photo(images[0])} alt="Artworks displayed in a museum gallery" />
+        <Image className="article-hero" src={photo(images[0])} alt="Artworks displayed in a museum gallery" width={1400} height={900} priority unoptimized />
         <div className="article-body">
           <p>走进展厅时，最先注意到的并不是某一件具体的作品，而是空间本身。墙面、光线与作品之间保持着恰好的距离，观看因此变成一件需要慢下来的事情。</p>
           <p>我试着不急于寻找作品背后的解释，而是先停留在它呈现出来的形状、颜色和质地上。某些细节只有在站得足够久之后才会出现。</p>
@@ -33,7 +34,7 @@ export default function CollectionExample() {
         </div>
         <div className="section-head"><span className="eyebrow">PHOTOGRAPHIC NOTES</span><span className="section-note">Selected views from the visit</span></div>
         <div className="article-gallery">
-          {images.map((id, index) => <img src={photo(id)} alt={`Museum photograph ${index + 1}`} key={id + index} />)}
+          {images.map((id, index) => <Image src={photo(id)} alt={`Museum photograph ${index + 1}`} key={id + index} width={1400} height={1000} unoptimized />)}
         </div>
       </article>
       <footer className="site-footer">
