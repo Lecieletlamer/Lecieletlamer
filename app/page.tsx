@@ -71,10 +71,6 @@ export default function Home() {
       </header>
 
       <section className="hero-editorial" aria-label="Introduction">
-        <div className="hero-topline" data-reveal>
-          <span>AN ONGOING PERSONAL ARCHIVE</span>
-          <span>VOL. 01 — 2026</span>
-        </div>
         <div className="hero-editorial-grid">
           <div className="hero-main-visual" data-reveal>
             <button className="hero-image-button hero-image-primary" onClick={() => setLightbox(0)} aria-label="Enlarge the landscape photograph">
