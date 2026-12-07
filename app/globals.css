@@ -96,12 +96,17 @@ button { font: inherit; }
 .article-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
 .article-gallery img { width: 100%; height: auto; display: block; }
 .article-gallery img:nth-child(3n) { margin-top: 70px; }
+ .mobile-menu { display: none; position: relative; }
+.mobile-menu summary { list-style: none; cursor: pointer; font-size: 9px; letter-spacing: .1em; color: #555; }
+.mobile-menu summary::-webkit-details-marker { display: none; }
+.mobile-menu-panel { position: absolute; z-index: 5; top: 28px; right: 0; width: 190px; padding: 18px; background: #fff; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.04); }
+.mobile-menu-panel a { font-size: 10px; letter-spacing: .06em; }
 @media (max-width: 760px) {
   .site-header { height: 70px; }
   .wordmark { font-size: 17px; }
   .header-right { gap: 0; }
-  .main-nav { gap: 13px; }
-  .main-nav a { font-size: 8px; letter-spacing: .02em; }
+  .header-right > .main-nav, .header-right > nav { display: none; }
+  .mobile-menu { display: block; }
   .search-link { display: none; }
   .hero { padding-top: 14px; }
   .hero-image { min-height: 300px; height: 68vw; }
