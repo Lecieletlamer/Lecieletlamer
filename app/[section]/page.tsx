@@ -64,7 +64,7 @@ export default async function SectionPage({ params }: { params: Promise<{ sectio
         <Link className="wordmark" href="/">Lecieletlamer</Link>
         <div className="header-right"><nav className="main-nav" aria-label="Main navigation">
           {Object.entries(sections).map(([slug, item]) => <Link key={slug} href={`/${slug}`}>{item.title}</Link>)}
-        </nav><Link className="search-link" href="/">HOME ↗</Link></div>
+        </nav><details className="mobile-menu"><summary>MENU +</summary><div className="mobile-menu-panel">{Object.entries(sections).map(([slug, item]) => <Link key={slug} href={`/${slug}`}>{item.number} / {item.title}</Link>)}</div></details><Link className="search-link" href="/">HOME ↗</Link></div>
       </header>
       <section className="page-intro">
         <div><div className="page-kicker">{data.number} / THE ARCHIVE</div><h1 className="page-title">{data.title}</h1></div>
