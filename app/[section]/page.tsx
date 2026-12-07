@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -71,9 +72,9 @@ export default async function SectionPage({ params }: { params: Promise<{ sectio
         <div><p className="page-description">{data.description}</p><p className="eyebrow" style={{ marginTop: 22 }}>{data.intro}</p></div>
       </section>
       <section className="archive-grid">
-        {data.items.map((item, index) => (
+        {data.items.map((item) => (
           <Link className="archive-card" href={section === "collections" ? "/collections/example" : "#"} key={item.title}>
-            <img src={photo(item.image)} alt={item.title} />
+            <Image src={photo(item.image)} alt={item.title} width={1400} height={1000} unoptimized />
             <h2>{item.title}</h2><p>{item.detail}</p>
           </Link>
         ))}
