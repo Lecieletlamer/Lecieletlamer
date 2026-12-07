@@ -23,6 +23,7 @@ export default function Home() {
           <nav className="main-nav" aria-label="Main navigation">
             {fields.map((field) => <Link key={field.number} href={field.href}>{field.title}</Link>)}
           </nav>
+          <details className="mobile-menu"><summary>MENU +</summary><div className="mobile-menu-panel">{fields.map((field) => <Link key={field.number} href={field.href}>{field.number} / {field.title}</Link>)}</div></details>
           <a className="search-link" href="#selected">INDEX ↗</a>
         </div>
       </header>
