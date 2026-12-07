@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const fields = [
@@ -29,7 +30,7 @@ export default function Home() {
       </header>
 
       <section className="hero">
-        <img className="hero-image" src={photo("photo-1470770841072-f978cf4d019e", 2200)} alt="A wide mountain lake beneath a soft sky" />
+        <Image className="hero-image" src={photo("photo-1470770841072-f978cf4d019e", 2200)} alt="A wide mountain lake beneath a soft sky" width={2200} height={1400} priority unoptimized />
         <div className="hero-caption">
           <h1>A collection of things<br />along the way.</h1>
           <div className="hero-copy">
@@ -48,7 +49,7 @@ export default function Home() {
           {fields.map((field) => (
             <Link className="field-card" href={field.href} key={field.number}>
               <div className="field-image-wrap">
-                <img className="field-image" src={photo(field.image, 1200)} alt={field.alt} />
+                <Image className="field-image" src={photo(field.image, 1200)} alt={field.alt} width={1200} height={900} unoptimized />
               </div>
               <div className="field-meta"><span className="field-title">{field.title}</span><span className="field-index">{field.number} / 04</span></div>
             </Link>
@@ -64,7 +65,7 @@ export default function Home() {
         <div className="selected-list">
           {entries.map((entry) => (
             <Link className="entry" href={entry.type === "COLLECTIONS" ? "/collections/example" : `/${entry.type.toLowerCase()}`} key={entry.title}>
-              <img src={photo(entry.image, 420)} alt="" />
+              <Image src={photo(entry.image, 420)} alt="" width={420} height={280} unoptimized />
               <div><div className="entry-type">{entry.type}</div><div className="entry-title">{entry.title}</div><div className="entry-date">{entry.date}</div></div>
             </Link>
           ))}
